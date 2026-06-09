@@ -1,0 +1,14 @@
+appsettings.json
+
+/bin/
+/obj/
+/packages/
+
+.vs/
+*.user
+*.suo
+
+*.mdf
+*.ldf
+
+!appsettings.example.json

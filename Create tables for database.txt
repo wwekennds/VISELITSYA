@@ -1,0 +1,29 @@
+CREATE DATABASE ProjectViselitsa;
+
+CREATE TABLE [dbo].[InfoOfGames] (
+    [IdGame]           INT           IDENTITY (1, 1) NOT NULL,
+    [Player1]          VARCHAR (100) NOT NULL,
+    [Player2]          VARCHAR (100) NOT NULL,
+    [Winner]           VARCHAR (100) NOT NULL,
+    [GuessWord]        VARCHAR (100) NOT NULL,
+    [CountTryForGuess] VARCHAR (100) NOT NULL,
+    PRIMARY KEY CLUSTERED ([IdGame] ASC)
+);
+
+CREATE TABLE [dbo].[Players] (
+    [Id]           INT           IDENTITY (1, 1) NOT NULL,
+    [NameUser]     VARCHAR (100) NOT NULL,
+    [Password]     VARCHAR (100) NOT NULL,
+    [Email]        VARCHAR (100) NOT NULL,
+    [CountWin]     INT           NOT NULL,
+    [CountOfGames] INT           NOT NULL,
+    PRIMARY KEY CLUSTERED ([Id] ASC)
+);
+
+## нужно заполнить эту таблицу любыми словами для игры
+CREATE TABLE [dbo].[WordsTable] (
+    [IdWord] INT           IDENTITY (1, 1) NOT NULL,
+    [Word]   VARCHAR (100) NOT NULL,
+    PRIMARY KEY CLUSTERED ([IdWord] ASC)
+);
+
